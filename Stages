@@ -1,0 +1,14 @@
+Stage 1:
+    - Basic grid with hashmap instead of 2D array - Done
+    - Basic structure of the objects - Done
+    - Protype of ant
+    - Random food placement
+    - Basic time magement, passing time
+    - Visualize
+Stage 2:
+    - Pheromone addition, make pheromones dictate behaviour
+    - Pathfinding to goal
+    - Colony core (nest) with stored food
+    - Ant castes workers, foragers, soldiers
+    - Larvae/queen logic when enough food, spawn more ants
+    - Each ant/group gets a role that can change dynamically

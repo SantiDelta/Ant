@@ -1,0 +1,14 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Simulation",
+            "type": "shell",
+            "command": "gcc simulation.c heap.c grid.c -o simulation",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": []
+        }
+    ]
+}
+
+    

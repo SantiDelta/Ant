@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Simulation",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/simulation",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "Build Simulation"
+        }
+    ]
+}
